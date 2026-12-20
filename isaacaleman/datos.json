@@ -1,0 +1,85 @@
+{
+ "app": "perfil-artista",
+ "v": 1,
+ "plantilla": "felino",
+ "nombre": "Isaac Aleman",
+ "kicker": "Cantante · Minatitlán",
+ "frase": "soñando despierto",
+ "generos": [
+  "Trap",
+  "Urbano",
+  "México"
+ ],
+ "verificado": true,
+ "desde": "2026",
+ "portada": "img/hero.jpg",
+ "portadaX": 50,
+ "portadaY": 30,
+ "avatar": "img/avatar.jpg",
+ "appleId": "6809937856",
+ "enlaces": {
+  "spotify": "https://open.spotify.com/artist/6iaGw92t8XGErlXWh8EY5S",
+  "apple": "https://music.apple.com/mx/artist/isaac-aleman/6809937856",
+  "instagram": "https://www.instagram.com/isaac.alemaan/",
+  "youtube": "",
+  "tiktok": "",
+  "whatsapp": "https://wa.me/529221225883"
+ },
+ "canciones": [
+  {
+   "t": "ClanD",
+   "s": "Soñando Despierto · con RzRuiz · ft. NahoMichi",
+   "img": "img/sonando.jpg",
+   "apple": "https://music.apple.com/mx/album/cland-feat-nahomichi/6811071421?i=6811071430",
+   "spotify": "https://open.spotify.com/track/2g95imgfmlHZAwe82xRQoW",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/ab/b2/62abb294-4a65-1f34-9643-799d3d448e67/mzaf_1861772631614390705.plus.aac.p.m4a",
+   "nuevo": false,
+   "ms": 161341
+  },
+  {
+   "t": "Tu Mula (Remix)",
+   "s": "Soñando Despierto · con RzRuiz",
+   "img": "img/sonando.jpg",
+   "apple": "https://music.apple.com/mx/album/tu-mula-remix/6811071421?i=6811071428",
+   "spotify": "https://open.spotify.com/track/7zq9hLMqL9NocFnpLslUJ6",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/15/8f/d5158f79-f6de-b9ff-f1f4-c50ba55f2425/mzaf_10610084570697197276.plus.aac.p.m4a",
+   "nuevo": false,
+   "ms": 126034
+  },
+  {
+   "t": "Una Vez Mas",
+   "s": "Soñando Despierto · con RzRuiz · ft. NahoMichi",
+   "img": "img/sonando.jpg",
+   "apple": "https://music.apple.com/mx/album/una-vez-mas-feat-nahomichi/6811071421?i=6811071431",
+   "spotify": "https://open.spotify.com/track/5v22Obxy8RoiCVZvLLRCWC",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/af/cb/daafcb11-58a4-198d-c176-0dc7b718fadb/mzaf_12673709300237113267.plus.aac.p.m4a",
+   "nuevo": false,
+   "ms": 230636
+  },
+  {
+   "t": "VeraNoO",
+   "s": "Soñando Despierto · con RzRuiz",
+   "img": "img/sonando.jpg",
+   "apple": "https://music.apple.com/mx/album/veranoo/6811071421?i=6811071429",
+   "spotify": "https://open.spotify.com/track/37hoOrZ6bpaPCVuBrDCVrn",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/6a/c0/086ac01b-1548-bacd-44e4-766a931fda55/mzaf_8214157596474949523.plus.aac.p.m4a",
+   "nuevo": false,
+   "ms": 158583
+  },
+  {
+   "t": "IceMan",
+   "s": "Soñando Despierto · con RzRuiz",
+   "img": "img/sonando.jpg",
+   "apple": "https://music.apple.com/mx/album/iceman/6811071421?i=6811071426",
+   "spotify": "https://open.spotify.com/track/4XrdNph2vA3YKPYkJycj4O",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/15/09/bc150955-160c-9f8e-b857-9b8a3a8ab927/mzaf_7036952759240878667.plus.aac.p.m4a",
+   "nuevo": false,
+   "ms": 208163
+  }
+ ]
+}

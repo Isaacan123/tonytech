@@ -213,10 +213,7 @@ h+=`<div class="sec" id="rocola"><h3>La rocola<em>Elige y dale play</em></h3><sp
 <div class="letrero"><span class="cod" id="lcod">A1</span><div class="marq"><span id="ltxt"></span></div></div></section>
 <div class="flow" id="flow">${C.map((c,i)=>`<button class="fc" data-i="${i}" aria-label="${esc(c.t)}"><span class="im" style="${css(c.img)}"></span><span class="c">${cod(i)}</span><b>${esc(c.t)}</b><small>${esc(c.s||nombre)}</small></button>`).join("")}</div>
 <div class="completa"><p id="cnota"></p><div id="cbtn"></div></div>
-<div class="sec"><h3>Selector<em>Canciones</em></h3><span>Presiona una tecla</span></div>
-<div class="tiras">${C.map((c,i)=>`<div class="tira" data-i="${i}"><button class="tecla" data-i="${i}" aria-label="Poner ${esc(c.t)}">${cod(i)}</button>
-<button class="papel" data-i="${i}">${c.nuevo?'<span class="nv">Nuevo</span>':""}<span class="tx"><b>${esc(c.t)}</b><span class="art">${esc(nombre)}</span><small>${esc(c.s||"")}</small></span><span class="cov" style="${css(c.img)}"></span></button>
-<div class="alt">${a(ap(c),"Apple Music")}${a(sp(c),"Spotify")}${a(yt(c),"YouTube")}</div></div>`).join("")}</div>`;
+`;
 }
 const ig=url(E.instagram), usr=ig?(ig.match(/instagram\.com\/([^/?#]+)/i)||[])[1]:"";
 h+=`<footer class="pie"><b>${esc(nombre)}</b>© ${new Date().getFullYear()}${usr?` · ${a(ig,"@"+esc(usr))}`:""}</footer>`;
@@ -226,7 +223,7 @@ $("app").innerHTML=h;
 if(!C.length)return;
 
 /* ---------- rocola ---------- */
-const audio=$("audio"), flow=$("flow"), cards=[...flow.children], tiras=[...document.querySelectorAll(".tira")], recpos=$("recpos");
+const audio=$("audio"), flow=$("flow"), cards=[...flow.children], recpos=$("recpos");
 let sel=-1, sonando=false, ocupada=false, lento=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const estado=v=>{sonando=v;document.body.classList.toggle("sonando",v);$("bpp").innerHTML=v?I.pausa:I.play;$("bpp").setAttribute("aria-label",v?"Pausar":"Reproducir");};
 function pinta(i){const c=C[i];
@@ -235,7 +232,7 @@ function pinta(i){const c=C[i];
   $("btit").textContent=c.t;$("bsub").textContent=cod(i)+" · "+(c.s||nombre);$("prog").style.width="0";
   $("cnota").innerHTML=c.preview?`Suena una muestra de 30 s de <b>${esc(c.t)}</b>. Escúchala completa:`:`Escucha <b>${esc(c.t)}</b> completa:`;
   $("cbtn").innerHTML=a(ap(c),I.apple+"Apple Music")+a(sp(c),I.spotify+"Spotify")+a(yt(c),I.youtube+"YouTube");
-  tiras.forEach((t,k)=>t.classList.toggle("on",k===i));
+  
   if("mediaSession" in navigator&&window.MediaMetadata){const im=img(c.img);try{navigator.mediaSession.metadata=new MediaMetadata({title:c.t,artist:nombre,album:c.s||"",artwork:im?[{src:new URL(im,location.href).href}]:[]});}catch(e){}}
 }
 async function cambia(i){ /* el brazo se levanta, sale un disco y entra el otro */
@@ -267,7 +264,7 @@ audio.addEventListener("error",()=>{if(sonando){estado(false);}});
 $("bpp").onclick=alterna;$("bant").onclick=()=>pon(sel-1);$("bsig").onclick=()=>pon(sel+1);
 if("mediaSession" in navigator){try{navigator.mediaSession.setActionHandler("previoustrack",()=>pon(sel-1));navigator.mediaSession.setActionHandler("nexttrack",()=>pon(sel+1));}catch(e){}}
 cards.forEach(c=>c.onclick=()=>{const i=+c.dataset.i;i===sel?alterna():pon(i,true);});
-document.querySelectorAll(".tecla,.papel").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(i===sel&&sonando){alterna();return;}pon(i,true);const r=$("rocola");if(r)r.scrollIntoView({behavior:lento?"auto":"smooth",block:"start"});});
+
 /* efecto de portadas en 3D */
 let raf=0,fin=0;
 function tres(){raf=0;const m=flow.scrollLeft+flow.clientWidth/2;

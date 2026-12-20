@@ -1,0 +1,199 @@
+{
+ "app": "perfil-artista",
+ "v": 1,
+ "nombre": "RzRuiz",
+ "kicker": "Cantante mexicano",
+ "frase": "todas sus canciones",
+ "generos": [
+  "Trap",
+  "Urbano",
+  "México"
+ ],
+ "verificado": true,
+ "desde": "2024",
+ "portada": "img/hero.jpg",
+ "portadaX": 0,
+ "portadaY": 18,
+ "avatar": "img/avatar.jpg",
+ "appleId": "1761618199",
+ "enlaces": {
+  "spotify": "https://open.spotify.com/artist/2vgTxEpS0jcxHrz1mB5sUQ",
+  "apple": "https://music.apple.com/mx/artist/rzruiz/1761618199",
+  "instagram": "https://www.instagram.com/elrzruiz",
+  "youtube": "",
+  "tiktok": "",
+  "whatsapp": ""
+ },
+ "canciones": [
+  {
+   "t": "CONALEP",
+   "s": "Los Niños Buenos Vol. 1 · con Ojmil<3 & DURAN · 2026",
+   "img": "img/c6827671175.jpg",
+   "apple": "https://music.apple.com/mx/album/conalep-feat-rzruiz/6827671175?i=6827671640",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/0e/dd/af0edd86-31b6-b130-e4e6-3d2517d826f6/mzaf_6902420543715734528.plus.aac.p.m4a",
+   "nuevo": true
+  },
+  {
+   "t": "LAROMPE</3",
+   "s": "Los Niños Buenos Vol. 1 · feat. CHIKI JM23 & Mau karl · 2026",
+   "img": "img/c6827671175.jpg",
+   "apple": "https://music.apple.com/mx/album/larompe-3-feat-rzruiz-chiki-jm23-mau-karl/6827671175?i=6827671642",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/e1/38/aee138a8-7aa7-6ec8-5eaa-7a452276baa8/mzaf_2010802497780167446.plus.aac.p.m4a",
+   "nuevo": true
+  },
+  {
+   "t": "IceMan",
+   "s": "Soñando Despierto · con Isaac Aleman · 2026",
+   "img": "img/c6811071421.jpg",
+   "apple": "https://music.apple.com/mx/album/iceman/6811071421?i=6811071426",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/15/09/bc150955-160c-9f8e-b857-9b8a3a8ab927/mzaf_7036952759240878667.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Tu Mula (Remix)",
+   "s": "Soñando Despierto · con Isaac Aleman · 2026",
+   "img": "img/c6811071421.jpg",
+   "apple": "https://music.apple.com/mx/album/tu-mula-remix/6811071421?i=6811071428",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/15/8f/d5158f79-f6de-b9ff-f1f4-c50ba55f2425/mzaf_10610084570697197276.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "VeraNoO",
+   "s": "Soñando Despierto · con Isaac Aleman · 2026",
+   "img": "img/c6811071421.jpg",
+   "apple": "https://music.apple.com/mx/album/veranoo/6811071421?i=6811071429",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/6a/c0/086ac01b-1548-bacd-44e4-766a931fda55/mzaf_8214157596474949523.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "ClanD",
+   "s": "Soñando Despierto · feat. NahoMichi · 2026",
+   "img": "img/c6811071421.jpg",
+   "apple": "https://music.apple.com/mx/album/cland-feat-nahomichi/6811071421?i=6811071430",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/ab/b2/62abb294-4a65-1f34-9643-799d3d448e67/mzaf_1861772631614390705.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Una Vez Mas",
+   "s": "Soñando Despierto · feat. NahoMichi · 2026",
+   "img": "img/c6811071421.jpg",
+   "apple": "https://music.apple.com/mx/album/una-vez-mas-feat-nahomichi/6811071421?i=6811071431",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/af/cb/daafcb11-58a4-198d-c176-0dc7b718fadb/mzaf_12673709300237113267.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Gula",
+   "s": "feat. Dezz · 2026",
+   "img": "img/c6810663307.jpg",
+   "apple": "https://music.apple.com/mx/album/gula-feat-dezz/6810663307?i=6810663309",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/76/fc/8876fc6a-e7a0-31f0-d57e-66020cd7f037/mzaf_1024450970032405496.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "CLXB",
+   "s": "con Ojmil<3 · 2026",
+   "img": "img/c1879588029.jpg",
+   "apple": "https://music.apple.com/mx/album/clxb-feat-rzruiz/1879588029?i=1879588030",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/2c/b5/ea2cb52d-cfa7-c7ef-bc75-d78eac828818/mzaf_17303263749488106243.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Trapin",
+   "s": "Sencillo · 2026",
+   "img": "img/c1881533352.jpg",
+   "apple": "https://music.apple.com/mx/album/trapin/1881533352?i=1881533353",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/9a/7b/4b9a7bd6-2907-71be-ba5a-5831f2c57afe/mzaf_10906682311257861329.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Fitness",
+   "s": "Sencillo · 2025",
+   "img": "img/c1881528387.jpg",
+   "apple": "https://music.apple.com/mx/album/fitness/1881528387?i=1881528390",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/23/51/912351d4-95fc-09bf-e7c4-fc9da26fb771/mzaf_10188639174325563298.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "For Real",
+   "s": "Sencillo · 2025",
+   "img": "img/c1881556672.jpg",
+   "apple": "https://music.apple.com/mx/album/for-real/1881556672?i=1881556674",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/a9/86/9ea98656-8d04-4774-c820-cf290f046312/mzaf_7142136565519087104.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Explicit",
+   "s": "feat. Ojmil<3 · 2025",
+   "img": "img/c6804390139.jpg",
+   "apple": "https://music.apple.com/mx/album/explicit-feat-ojmil-3/6804390139?i=6804390140",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/6f/7a/486f7a4e-b1b5-a630-908f-963c53b663c3/mzaf_6610518252976265582.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "FEKAS",
+   "s": "Sencillo · 2025",
+   "img": "img/c1881564761.jpg",
+   "apple": "https://music.apple.com/mx/album/fekas/1881564761?i=1881564762",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/34/9a/6e349a35-df50-ce47-8542-ca169e1377f4/mzaf_13355034758725738885.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Me Quite De Esa",
+   "s": "Sencillo · 2024",
+   "img": "img/c6804391912.jpg",
+   "apple": "https://music.apple.com/mx/album/me-quite-de-esa/6804391912?i=6804391913",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/64/0a/6d640af0-db84-1daa-7c74-f1a5e4c3f739/mzaf_8143003538605606861.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Coronado",
+   "s": "Sencillo · 2024",
+   "img": "img/c6804385864.jpg",
+   "apple": "https://music.apple.com/mx/album/coronado/6804385864?i=6804385865",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/8f/e9/3c8fe92d-9c0e-2d54-4209-8844fca5c7fa/mzaf_9106770906005179768.plus.aac.p.m4a",
+   "nuevo": false
+  },
+  {
+   "t": "Maison Margiela",
+   "s": "Sencillo · 2024",
+   "img": "img/c6804385740.jpg",
+   "apple": "https://music.apple.com/mx/album/maison-margiela/6804385740?i=6804385743",
+   "spotify": "",
+   "youtube": "",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/2c/39/292c3943-9ab8-c781-1c03-99dcf3a8afee/mzaf_13003668542889838340.plus.aac.p.m4a",
+   "nuevo": false
+  }
+ ]
+}

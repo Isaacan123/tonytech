@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RzRuiz · Cantante mexicano</title>
+<meta name="description" content="RzRuiz — cantante mexicano. Escucha todas sus canciones en Spotify y Apple Music y síguelo en Instagram.">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="RzRuiz">
+<meta property="og:description" content="Cantante mexicano · Todas sus canciones en un solo lugar">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="profile">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;500;600;800;900&display=swap">
+<style>
+:root{--bg:#050507;--fg:#f5f5f7;--mut:rgba(245,245,247,.62);--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.07);--acc:#1DB954;--acc2:#fa2d48;
+  --serif:"Playfair Display",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg)}
+body{color:var(--fg);font-family:var(--sans);min-height:100dvh;position:relative;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.fondo{position:fixed;inset:0;z-index:-2;background:#050507 url(img/fondo.jpg) center/cover no-repeat}
+.fondo::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 0%,rgba(5,5,7,.0) 0%,rgba(5,5,7,.55) 55%,#050507 100%)}
+.grano{position:fixed;inset:0;z-index:-1;opacity:.08;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:460px;margin:0 auto;padding:0 16px 56px}
+
+/* ---- cabecera con disco ---- */
+.hero{position:relative;height:430px;margin:0 -16px;overflow:hidden}
+.hero .foto{position:absolute;inset:0;background:url(img/hero.jpg) 38% 18%/cover no-repeat;transform:scale(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,7,.15) 0%,rgba(5,5,7,0) 30%,rgba(5,5,7,.75) 70%,#050507 100%)}
+.disco{position:absolute;right:-96px;top:150px;width:270px;height:270px;border-radius:50%;background:url(img/disco.jpg) center/cover;
+  box-shadow:0 0 0 1px rgba(255,255,255,.18),0 30px 80px rgba(0,0,0,.7),inset 0 0 40px rgba(0,0,0,.4);animation:gira 14s linear infinite;z-index:1}
+.disco::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle at center,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.035) 2px 3px);mix-blend-mode:screen}
+.disco::after{content:"";position:absolute;left:50%;top:50%;width:70px;height:70px;transform:translate(-50%,-50%);border-radius:50%;background:#0a0a0c;box-shadow:0 0 0 6px rgba(255,255,255,.08),inset 0 0 0 14px #141418,inset 0 0 0 16px rgba(255,255,255,.12)}
+.brillo{position:absolute;right:-96px;top:150px;width:270px;height:270px;border-radius:50%;z-index:2;pointer-events:none;background:conic-gradient(from 200deg,rgba(255,255,255,0) 0 70%,rgba(255,255,255,.28) 78%,rgba(255,255,255,0) 86%);animation:gira 9s linear infinite reverse}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.disco,.brillo{animation:none}}
+.titulo{position:absolute;left:16px;right:16px;bottom:22px;z-index:3}
+.titulo .k{display:block;font:900 11px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.titulo h1{font:900 clamp(54px,17vw,76px)/.9 var(--sans);letter-spacing:-.045em;text-transform:uppercase}
+.titulo h1 em{display:block;font:italic 500 clamp(44px,14vw,64px)/.95 var(--serif);text-transform:none;letter-spacing:-.01em;margin-top:-4px;color:#fff}
+
+/* ---- tarjeta de perfil ---- */
+.perfil{position:relative;margin-top:-6px;padding:22px 18px 18px;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.05));border:1px solid var(--line);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.perfil .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;text-align:center}
+.perfil .n{font:800 20px/1 var(--sans);letter-spacing:-.02em}.perfil .n small{display:block;font:500 11px/1.4 var(--sans);color:var(--mut);margin-top:5px;letter-spacing:.02em}
+.av{width:108px;height:108px;border-radius:50%;padding:3px;background:conic-gradient(from 120deg,#7dd3fc,#c084fc,#fda4af,#fde68a,#7dd3fc);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid #0a0a0c}
+.nombre{text-align:center;margin-top:14px}
+.nombre h2{display:inline-flex;align-items:center;gap:7px;font:700 24px/1.1 var(--sans);letter-spacing:-.02em}
+.nombre h2 svg{width:20px;height:20px}
+.nombre p{margin-top:8px;font-size:13px;color:var(--mut);letter-spacing:.06em}
+.nombre p b{color:var(--fg);font-weight:600}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:999px;text-decoration:none;color:var(--fg);font:600 14px var(--sans);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.12)}
+.btn.sp{background:var(--acc);border-color:transparent;color:#07130a}
+.btn svg{width:18px;height:18px;flex:none}
+.plats{display:flex;gap:8px;margin-top:10px}
+.plats a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:44px;border-radius:14px;background:rgba(0,0,0,.35);border:1px solid var(--line);color:var(--fg);text-decoration:none;font:600 12px var(--sans);white-space:nowrap;padding:0 6px}
+.plats svg{width:16px;height:16px;flex:none}
+
+/* ---- canciones ---- */
+.sec{display:flex;align-items:baseline;justify-content:space-between;margin:30px 2px 12px}
+.sec h3{font:900 11px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--mut)}
+.sec h3 em{display:block;margin-top:6px;font:italic 500 30px/1 var(--serif);letter-spacing:-.01em;text-transform:none;color:var(--fg)}
+.sec span{font-size:12px;color:var(--mut)}
+.lista{display:flex;flex-direction:column;gap:9px}
+.cancion{display:grid;grid-template-columns:62px 1fr auto;align-items:center;gap:13px;padding:9px 10px 9px 9px;border-radius:20px;background:var(--glass);border:1px solid var(--line);text-decoration:none;color:var(--fg);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:transform .2s,background .2s;position:relative;overflow:hidden}
+.cancion:hover{transform:translateY(-2px);background:rgba(255,255,255,.11)}
+.cancion .cov{width:62px;height:62px;border-radius:14px;object-fit:cover;display:block;box-shadow:0 8px 20px rgba(0,0,0,.5)}
+.cancion .tx{min-width:0}
+.cancion b{display:block;font:700 15.5px/1.2 var(--sans);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cancion small{display:block;margin-top:3px;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cancion .tag{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:999px;font:700 9.5px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.12);color:var(--fg);vertical-align:middle}
+.cancion .tag.n{background:var(--acc2);color:#fff}
+.play{width:44px;height:44px;border-radius:50%;background:#fff;color:#000;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.play svg{width:16px;height:16px;margin-left:2px}
+.alt{display:flex;justify-content:flex-end;gap:14px;margin:4px 6px 0;font-size:11.5px;color:var(--mut)}
+.alt a{color:var(--mut);text-decoration:none;display:inline-flex;align-items:center;gap:5px}.alt a svg{width:13px;height:13px}
+.alt a:hover{color:var(--fg)}
+
+/* ---- barra "sonando" ---- */
+.now{position:sticky;bottom:12px;z-index:5;margin-top:26px;display:grid;grid-template-columns:46px 1fr auto;align-items:center;gap:12px;padding:8px 10px 8px 8px;border-radius:999px;background:rgba(12,12,16,.78);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 20px 50px rgba(0,0,0,.6);text-decoration:none;color:var(--fg)}
+.now img{width:46px;height:46px;border-radius:50%;object-fit:cover;animation:gira 8s linear infinite}
+.now b{display:block;font:700 13px/1.2 var(--sans)}.now small{display:block;font-size:11px;color:var(--mut);margin-top:2px}
+.ondas{display:flex;align-items:center;gap:2px;height:22px;margin-right:4px}
+.ondas i{display:block;width:3px;height:6px;border-radius:2px;background:var(--acc);animation:onda 1s ease-in-out infinite}
+.ondas i:nth-child(2){animation-delay:.15s}.ondas i:nth-child(3){animation-delay:.3s}.ondas i:nth-child(4){animation-delay:.45s}.ondas i:nth-child(5){animation-delay:.6s}
+@keyframes onda{50%{height:20px}}
+.pie{text-align:center;margin-top:40px;color:var(--mut);font-size:12px}
+.pie b{display:block;font:italic 500 22px/1 var(--serif);color:var(--fg);margin-bottom:6px}
+.pie a{color:var(--mut)}
+.sube{animation:sube .7s cubic-bezier(.2,.8,.2,1) both}
+.lista .cancion:nth-child(n){animation:sube .6s cubic-bezier(.2,.8,.2,1) both}
+.lista .cancion:nth-child(1){animation-delay:.05s}.lista .cancion:nth-child(2){animation-delay:.1s}.lista .cancion:nth-child(3){animation-delay:.15s}.lista .cancion:nth-child(4){animation-delay:.2s}.lista .cancion:nth-child(5){animation-delay:.25s}.lista .cancion:nth-child(6){animation-delay:.3s}.lista .cancion:nth-child(7){animation-delay:.35s}.lista .cancion:nth-child(8){animation-delay:.4s}.lista .cancion:nth-child(9){animation-delay:.45s}.lista .cancion:nth-child(10){animation-delay:.5s}.lista .cancion:nth-child(11){animation-delay:.55s}
+@keyframes sube{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){.sube,.lista .cancion,.now img,.ondas i{animation:none}}
+</style>
+</head>
+<body>
+<div class="fondo" aria-hidden="true"></div><div class="grano" aria-hidden="true"></div>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="foto"></div>
+    <div class="disco" aria-hidden="true"></div><div class="brillo" aria-hidden="true"></div>
+    <div class="titulo">
+      <span class="k">Cantante mexicano</span>
+      <h1>RzRuiz<em>todas sus canciones</em></h1>
+    </div>
+  </header>
+
+  <section class="perfil sube" aria-label="Perfil">
+    <div class="top">
+      <div class="n">11<small>lanzamientos</small></div>
+      <div class="av"><img src="img/avatar.jpg" alt="RzRuiz"></div>
+      <div class="n">2024<small>desde</small></div>
+    </div>
+    <div class="nombre">
+      <h2>RzRuiz <svg viewBox="0 0 24 24" aria-label="Verificado"><circle cx="12" cy="12" r="11" fill="#1d9bf0"/><path d="M7 12.4l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h2>
+      <p><b>Trap</b> · <b>Urbano</b> · <b>México</b></p>
+    </div>
+    <div class="btns">
+      <a class="btn sp" href="https://open.spotify.com/artist/2vgTxEpS0jcxHrz1mB5sUQ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.7.7 0 0 1-1 .2c-2.6-1.6-5.9-2-9.8-1.1a.7.7 0 1 1-.3-1.4c4.2-1 7.9-.5 10.8 1.3.3.2.4.7.3 1zm1.2-2.7a.9.9 0 0 1-1.2.3c-3-1.8-7.5-2.4-11-1.3a.9.9 0 1 1-.5-1.7c4-1.2 9-.6 12.4 1.5.4.2.5.8.3 1.2zm.1-2.8C14.3 8.8 8.4 8.6 5 9.6a1 1 0 1 1-.6-2c3.9-1.2 10.4-1 14.5 1.5a1 1 0 0 1-1 1.8z"/></svg>Seguir en Spotify</a>
+      <a class="btn" href="https://www.instagram.com/elrzruiz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+    </div>
+    <div class="plats">
+      <a href="https://music.apple.com/mx/artist/rzruiz/1761618199" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 2.1c.1 1.2-.3 2.3-1 3.1-.7.9-1.9 1.5-3 1.4-.1-1.1.4-2.3 1.1-3.1.7-.8 2-1.4 2.9-1.4zM20 17.3c-.6 1.4-.9 2-1.7 3.2-1.1 1.7-2.7 3.8-4.6 3.8-1.7 0-2.2-1.1-4.5-1.1s-2.9 1.1-4.6 1.1C2.7 24.3 1.2 22.4.1 20.7-2.9 16-3.3 10.5-1.5 7.6c1.3-2 3.3-3.2 5.2-3.2 1.9 0 3.2 1.1 4.8 1.1 1.6 0 2.5-1.1 4.8-1.1 1.7 0 3.5.9 4.8 2.5-4.2 2.3-3.5 8.3 1.8 10.4z" transform="translate(2 -1) scale(.85)"/></svg>Apple Music</a>
+      <a href="https://open.spotify.com/artist/2vgTxEpS0jcxHrz1mB5sUQ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.7.7 0 0 1-1 .2c-2.6-1.6-5.9-2-9.8-1.1a.7.7 0 1 1-.3-1.4c4.2-1 7.9-.5 10.8 1.3.3.2.4.7.3 1zm1.2-2.7a.9.9 0 0 1-1.2.3c-3-1.8-7.5-2.4-11-1.3a.9.9 0 1 1-.5-1.7c4-1.2 9-.6 12.4 1.5.4.2.5.8.3 1.2zm.1-2.8C14.3 8.8 8.4 8.6 5 9.6a1 1 0 1 1-.6-2c3.9-1.2 10.4-1 14.5 1.5a1 1 0 0 1-1 1.8z"/></svg>Spotify</a>
+      <a href="https://www.youtube.com/results?search_query=RzRuiz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.3V8.7l6 3.3z"/></svg>YouTube</a>
+    </div>
+  </section>
+
+  <div class="sec"><h3>Discografía<em>Canciones</em></h3><span>Toca para escuchar</span></div>
+  <div class="lista" id="lista"></div>
+
+  <a class="now" id="now" href="https://music.apple.com/mx/album/so%C3%B1ando-despierto-ep/6811071421" target="_blank" rel="noopener">
+    <img src="img/sonando.jpg" alt="">
+    <span><b>Soñando Despierto</b><small>Lo más nuevo · RzRuiz</small></span>
+    <span class="ondas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+  </a>
+
+  <footer class="pie"><b>RzRuiz</b>© <span id="anio"></span> · <a href="https://www.instagram.com/elrzruiz" target="_blank" rel="noopener">@elrzruiz</a></footer>
+</div>
+
+<script>
+const C=[
+ {t:"Soñando Despierto",s:"EP · 2026 · con Isaac Aleman",i:"sonando",a:"https://music.apple.com/mx/album/so%C3%B1ando-despierto-ep/6811071421",tag:"nuevo"},
+ {t:"Gula",s:"feat. Dezz · 2026",i:"gula",a:"https://music.apple.com/mx/album/gula-feat-dezz-single/6810663307",tag:"nuevo"},
+ {t:"CLXB",s:"Ojmil<3 feat. RzRuiz · 2026",i:"clxb",a:"https://music.apple.com/mx/album/clxb-feat-rzruiz-single/1879588029"},
+ {t:"Trapin",s:"Sencillo · 2026",i:"trapin",a:"https://music.apple.com/mx/album/trapin-single/1881533352"},
+ {t:"Fitness",s:"Sencillo · 2025",i:"fitness",a:"https://music.apple.com/mx/album/fitness-single/1881528387"},
+ {t:"For Real",s:"Sencillo · 2025",i:"forreal",a:"https://music.apple.com/mx/album/for-real-single/1881556672"},
+ {t:"Explicit",s:"feat. Ojmil<3 · 2025",i:"explicit",a:"https://music.apple.com/mx/album/explicit-feat-ojmil-3-single/6804390139"},
+ {t:"FEKAS",s:"Sencillo · 2025",i:"fekas",a:"https://music.apple.com/mx/album/fekas-single/1881564761"},
+ {t:"Me Quité De Esa",s:"Sencillo · 2024",i:"mequite",a:"https://music.apple.com/mx/album/me-quite-de-esa-single/6804391912"},
+ {t:"Coronado",s:"Sencillo · 2024",i:"coronado",a:"https://music.apple.com/mx/album/coronado-single/6804385864"},
+ {t:"Maison Margiela",s:"Sencillo · 2024",i:"margiela",a:"https://music.apple.com/mx/album/maison-margiela-single/6804385740"}
+];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SP=t=>"https://open.spotify.com/search/"+encodeURIComponent("RzRuiz "+t);
+const YT=t=>"https://www.youtube.com/results?search_query="+encodeURIComponent("RzRuiz "+t);
+document.getElementById("lista").innerHTML=C.map(c=>`
+<div>
+ <a class="cancion" href="${c.a}" target="_blank" rel="noopener">
+  <img class="cov" src="img/${c.i}.jpg" alt="" loading="lazy">
+  <span class="tx"><b>${esc(c.t)}${c.tag?`<span class="tag n">${c.tag}</span>`:""}</b><small>${esc(c.s)}</small></span>
+  <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span>
+ </a>
+ <div class="alt"><a href="${SP(c.t)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>Spotify</a><a href="${YT(c.t)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg>YouTube</a></div>
+</div>`).join("");
+document.getElementById("anio").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
